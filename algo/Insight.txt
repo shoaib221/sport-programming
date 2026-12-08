@@ -1,0 +1,47 @@
+
+String Matching 
+    1. Knuth-Morris-Pratt 
+        - single pattern 
+    2. Aho-Corasick 
+        - multiple patterns 
+
+Flow Algorithm 
+
+the shortest path in the graph 
+1. undirected graph 
+    positive - dijkstra (single-source , v*log2(e) ), floyd-warshall (all-pair,n^3) 
+    negative edge - undefined 
+2. directed graph - 
+    positive - dijkstra(single-source, eloge), floyd-warshall (all-pair,n^3) 
+    negative edge - bellman-ford(single-source,ve), floyd-warshall (all-pair,n^3) 
+    negative cycle - undefined, detection by bellman-ford, floyd-warshall 
+    
+    
+Range Minimum Query & range sum
+1. Segment tree
+    - time(n*2, logn), space(4n)
+    - dynamic data
+2. Binary Indexed Tree/ Fenwick Tree 
+    - time(nlogn, logn), space(n) 
+    - dynamic data 
+    - only [0,r] type query 
+3.Sparse Table 
+    - time(nlogn, 1), space(nlogn) 
+    - static data 
+    
+Sorting 
+1. bubble sort 
+    tc - n^2, sc - n 
+2. Merge Sort 
+3. Quick Sort
+    ave nlogn
+    worst n^2 (when data is sorted)
+4. Count Sort
+
+Minimum Spanning Tree (both works on negative edge/cycle)
+    1. Prim's Algorithm
+    2. Kruskal's Algorithm
+
+
+
+
